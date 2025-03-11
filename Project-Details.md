@@ -4,3 +4,6 @@ Projects that I worked on:
 
 [Agtech(Crop-recommendation).pdf](https://github.com/user-attachments/files/19174211/Agtech.Crop-recommendation.pdf)
 
+[GOOGLE APP RATING ANALYSIS488&520.pdf](https://github.com/user-attachments/files/19174241/GOOGLE.APP.RATING.ANALYSIS488.520.pdf)
+
+[DATA ANALYTICS project_final_ppt.pdf](https://github.com/user-attachments/files/19174242/DATA.ANALYTICS.project_final_ppt.pdf)
